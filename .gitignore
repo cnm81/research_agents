@@ -79,6 +79,7 @@ data/
 # Logs
 logs/
 *.log
+trace_logs/
 
 # Temporary files
 tmp/
